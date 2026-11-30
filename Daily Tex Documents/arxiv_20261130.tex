@@ -1,0 +1,190 @@
+\documentclass[9pt, a4paper]{article}
+% ======================
+% 基础文档设置与中文支持
+% ======================
+\usepackage{geometry}           % 页面布局控制（边距、纸张大小等）
+\geometry{scale=0.75}
+\usepackage{setspace}           % 行间距控制
+\usepackage{fontspec}           % 高级字体控制
+\usepackage{xeCJK}              % 中文字体支持
+\usepackage{ctex}               % 完整中文支持
+\usepackage{CJKutf8}            % UTF-8编码支持（备用）
+\usepackage{zhnumber}           % 中文数字转换
+
+% ======================
+% 数学相关包
+% ======================
+\usepackage{amsmath}            % 基础数学公式（矩阵、多行公式等）
+\usepackage{amssymb}            % 扩展数学符号
+\usepackage{amsthm}             % 定理环境定制
+\usepackage{mathtools}          % amsmath的增强版（矩阵、符号等）
+\usepackage{mathrsfs}           % 提供花体字母
+\usepackage{latexsym}           % 特殊数学符号
+\usepackage{stmaryrd}            % 额外数学符号
+
+% ======================
+% 图形与绘图
+% ======================
+\usepackage{graphicx}           % 图片插入（\includegraphics）
+\usepackage{tikz}               % 矢量绘图核心包
+\usepackage{tikz-cd}            % 交换图绘制（范畴论）
+%\usepackage{quiver}             
+
+% ======================
+% 参考文献与引用
+% ======================
+\usepackage[authoryear]{natbib} % 作者-年份引用格式
+\usepackage{etoolbox}           % 参考文献工具（定制bib样式）
+
+% ======================
+% 超链接与交互
+% ======================
+\usepackage{xcolor}             % 颜色支持（链接着色）
+\usepackage{hyperref}           % 超链接/书签（需最后加载）
+\hypersetup{                    % hyperref配置
+    colorlinks=true,            % 彩色链接而非方框
+    citecolor=green,            % 引用颜色
+    urlcolor=red,               % 外部URL颜色
+    bookmarksnumbered=true      % 书签显示章节编号
+}
+\usepackage{cleveref}           % 智能引用（\cref自动识别类型）
+
+% ======================
+% 列表与布局增强
+% ======================
+\usepackage{enumitem}           % 列表定制（间距、标签等）
+\usepackage{fancyhdr}           % 页眉页脚定制
+\usepackage{lmodern}            % 拉丁现代字体（矢量字体）
+
+% ======================
+% 其他工具
+% ======================
+\usepackage{pdfpages} 
+
+% 定理环境样式
+\theoremstyle{plain}
+\newtheorem{theorem}{定理}
+\newtheorem{lemma}[theorem]{引理}
+\newtheorem{corollary}[theorem]{推论}
+\newtheorem{proposition}[theorem]{命题}
+
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{定义}
+\newtheorem{example}[theorem]{示例}
+\newtheorem{remark}[theorem]{注记}
+
+\theoremstyle{remark}
+
+% 自定义命令
+\definecolor{arxivblue}{RGB}{0, 102, 204}
+\newcommand{\arxiv}[3]{\href{https://arxiv.org/abs/#1}{#1}, \textbf{\textcolor{arxivblue}{#2}}, #3}
+\newcommand{\AGnumber}{24}
+\newcommand{\RTQAnumber}{13}
+\newcommand{\NewestDate}{2026年11月30日}
+
+\newcommand{\todayarXiver}{} %今天的整理者！
+
+
+
+\begin{document}
+\begin{center}
+    \Huge\textbf{不漏arXiv：\NewestDate\footnote{感谢arXiv提供的服务.}\footnote{今天的整理者是\todayarXiver}\footnote{由于arXiv api的局限性, 实际上获取的是arXiv api给出的最近三天submit的所有论文, 和recent页面可能有一定的差异. 三个category中没有进行去重, 顺序也可能存在一定问题, 麻烦整理者自行增删.}} \\
+\end{center}
+
+\setcounter{section}{-1}
+
+\begin{center}
+    今日AG数量：\AGnumber
+    
+    今日RT \& QA数量：\RTQAnumber
+    
+\end{center}
+
+
+\section{精选}
+
+
+\section{AG}
+%AG begin
+\arxiv{2611.37923v1}{Explicit bounds in elliptic Calabi-Yau threefolds: dialogues between physics and geometry}{Seung-Joo Lee}
+
+\arxiv{2611.37911v1}{Non-existence of quintic surfaces with 20 cusps and of canonical maps of degree 9 in Beauville's second case}{Lev Borisov, Carlos Rito, Xavier Roulleau}
+
+\arxiv{2611.37886v1}{Complete characterization of cyclic polynomials on polyballs}{Jeet Sampat}
+
+\arxiv{2611.37860v1}{Symplectic Noether-Lefschetz modularity}{Luis García, François Greer, Aitor Iribar López}
+
+\arxiv{2611.37810v1}{Green profiles and positive harmonic functions near isolated subanalytic singularities}{Flavio Mosca}
+
+\arxiv{2611.37782v1}{Rationality of Fano threefolds and intermediate Jacobians}{Yilong Zhang}
+
+\arxiv{2611.37779v1}{Determinantal Classification of Foliations on $\mathbb{CP}^2$ with a Unique Singular Point with Nonzero Linear Part}{Claudia R. Alcántara}
+
+\arxiv{2611.37716v1}{Purity and Quot schemes on surfaces}{Shivang Jindal, Archi Kaushik, Sergej Monavari 等}
+
+\arxiv{2611.37714v1}{Goresky--MacPherson duality for bow varieties of affine type A}{Junzhe Lyu, Richard Rimanyi}
+
+\arxiv{2611.37627v1}{$\mathbb{E}_\infty$-Coherent Motivic Chern Classes}{Amos Kaminski}
+
+\arxiv{2611.37619v1}{Cohomological modularity of Noether--Lefschetz cycles on $\mathcal{A}_g(N)$}{Hanyu Yao}
+
+\arxiv{2611.37543v1}{Exotic diffeomorphisms and the filling-in problem for complex surfaces}{Qizheng You, Zuyi Zhang}
+
+\arxiv{2611.37454v1}{Rational cohomology of the space of equations of GIT-stable plane quartic curves}{Maksym Dolgikh}
+
+\arxiv{2611.37416v1}{Polynomial solutions of the Monge-Ampère equation in four variables: affine directions and the Legendre transform}{Elżbieta Adamus, Zbigniew Hajto}
+
+\arxiv{2611.37398v1}{On K3 complete intersections with maximal number of lines}{Alex Degtyarev, Sławomir Rams}
+
+\arxiv{2611.37329v1}{A Numerical Fixed-Point Criterion and a Characterization of the Generalized Suzuki Curve}{Saeed Tafazolian, Yuri Da Silva}
+
+\arxiv{2611.37261v1}{Non-archimedean uniformization of fake quadrics}{Jonah Mendel, Alina Vdovina}
+
+\arxiv{2611.37260v1}{The monodromy manifold of the difference Painlevé equation of type $A_2^{(1)*}$}{Marta Mazzocco, Anna Nefedova, Vladimir Rubtsov}
+
+\arxiv{2611.37184v1}{Mixed Weight Formal Linearity and $\ell$-adic Cohomology Jump Loci}{Ningyi Li}
+
+\arxiv{2611.37147v1}{Correspondence between Gravitational Virtual Structure Constants and Gravitational Gromov-Witten Invariants of Projective Calabi-Yau Hypersurfaces}{Masao Jinzenji}
+
+\arxiv{2611.37066v1}{On the symplectic deformation invariance of Kodaira dimension for threefolds}{Jingcao Wu}
+
+\arxiv{2611.36970v1}{Counting maximal subbundles on singular curves}{Arkamouli Debnath}
+
+\arxiv{2611.36911v1}{A remarkable subset of polar hyperplanes of the multivariable motivic zeta function}{Marko Čmrlec, Shokhzod Kurokboev, Quan Shi 等}
+
+\arxiv{2611.36806v1}{On the Hodge theory of fibers of complex polynomial maps}{Laurentiu Maxim, John Messina}
+
+%AG end
+
+\section{RT \& QA}
+%RT&QA begin
+\arxiv{2611.37714v1}{Goresky--MacPherson duality for bow varieties of affine type A}{Junzhe Lyu, Richard Rimanyi}
+
+\arxiv{2611.37580v1}{Quantum wreath products and Schur--Weyl duality III}{Chun-Ju Lai, Daniel K. Nakano, Ziqing Xiang}
+
+\arxiv{2611.37564v1}{Construction and exhaustion of enhanced supercuspidal Langlands parameters from Galois-side Yu data}{Manish Mishra}
+
+\arxiv{2611.37361v1}{Generalized Whittaker models and rational orbit closures for reductive groups}{Taiwang Deng}
+
+\arxiv{2611.36913v1}{A geometric realization of quantum cluster characters and multiplication formula}{Chao Shen, Jie Xiao, Fan Xu}
+
+\arxiv{2611.36739v1}{The split exceptional theta correspondence for $\mathrm{PGL}_2\times F_4$}{Gordan Savin}
+
+\arxiv{2611.37597v1}{On minimal singular vectors of $V^κ(\g)$ and associated Weyl elements for types $F_4$ and $G_2$}{Cuipo Jiang, Yubing Zhang}
+
+\arxiv{2611.37580v1}{Quantum wreath products and Schur--Weyl duality III}{Chun-Ju Lai, Daniel K. Nakano, Ziqing Xiang}
+
+\arxiv{2611.37542v1}{Reflection Matrices by Contraction and Reduction}{Niklas Beisert, Danilo Lučić}
+
+\arxiv{2611.37355v1}{Wakimoto-type realization via BV quantization}{Taichi Yano}
+
+\arxiv{2611.37332v1}{Crystal bases for quantum Borcherds-Bozec superalgebra}{Zhaobing Fan, Jiaqi Huang, Ziqi Xin}
+
+\arxiv{2611.37319v1}{Kashiwara-Vergne relation for multiple zeta values}{Hanamichi Kawamura, Takumi Maesaka}
+
+\arxiv{2611.36913v1}{A geometric realization of quantum cluster characters and multiplication formula}{Chao Shen, Jie Xiao, Fan Xu}
+
+%RT&QA end
+
+
+\end{document}
