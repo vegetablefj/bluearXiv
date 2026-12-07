@@ -1,0 +1,182 @@
+\documentclass[9pt, a4paper]{article}
+% ======================
+% 基础文档设置与中文支持
+% ======================
+\usepackage{geometry}           % 页面布局控制（边距、纸张大小等）
+\geometry{scale=0.75}
+\usepackage{setspace}           % 行间距控制
+\usepackage{fontspec}           % 高级字体控制
+\usepackage{xeCJK}              % 中文字体支持
+\usepackage{ctex}               % 完整中文支持
+\usepackage{CJKutf8}            % UTF-8编码支持（备用）
+\usepackage{zhnumber}           % 中文数字转换
+
+% ======================
+% 数学相关包
+% ======================
+\usepackage{amsmath}            % 基础数学公式（矩阵、多行公式等）
+\usepackage{amssymb}            % 扩展数学符号
+\usepackage{amsthm}             % 定理环境定制
+\usepackage{mathtools}          % amsmath的增强版（矩阵、符号等）
+\usepackage{mathrsfs}           % 提供花体字母
+\usepackage{latexsym}           % 特殊数学符号
+\usepackage{stmaryrd}            % 额外数学符号
+
+% ======================
+% 图形与绘图
+% ======================
+\usepackage{graphicx}           % 图片插入（\includegraphics）
+\usepackage{tikz}               % 矢量绘图核心包
+\usepackage{tikz-cd}            % 交换图绘制（范畴论）
+%\usepackage{quiver}             
+
+% ======================
+% 参考文献与引用
+% ======================
+\usepackage[authoryear]{natbib} % 作者-年份引用格式
+\usepackage{etoolbox}           % 参考文献工具（定制bib样式）
+
+% ======================
+% 超链接与交互
+% ======================
+\usepackage{xcolor}             % 颜色支持（链接着色）
+\usepackage{hyperref}           % 超链接/书签（需最后加载）
+\hypersetup{                    % hyperref配置
+    colorlinks=true,            % 彩色链接而非方框
+    citecolor=green,            % 引用颜色
+    urlcolor=red,               % 外部URL颜色
+    bookmarksnumbered=true      % 书签显示章节编号
+}
+\usepackage{cleveref}           % 智能引用（\cref自动识别类型）
+
+% ======================
+% 列表与布局增强
+% ======================
+\usepackage{enumitem}           % 列表定制（间距、标签等）
+\usepackage{fancyhdr}           % 页眉页脚定制
+\usepackage{lmodern}            % 拉丁现代字体（矢量字体）
+
+% ======================
+% 其他工具
+% ======================
+\usepackage{pdfpages} 
+
+% 定理环境样式
+\theoremstyle{plain}
+\newtheorem{theorem}{定理}
+\newtheorem{lemma}[theorem]{引理}
+\newtheorem{corollary}[theorem]{推论}
+\newtheorem{proposition}[theorem]{命题}
+
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{定义}
+\newtheorem{example}[theorem]{示例}
+\newtheorem{remark}[theorem]{注记}
+
+\theoremstyle{remark}
+
+% 自定义命令
+\definecolor{arxivblue}{RGB}{0, 102, 204}
+\newcommand{\arxiv}[3]{\href{https://arxiv.org/abs/#1}{#1}, \textbf{\textcolor{arxivblue}{#2}}, #3}
+\newcommand{\AGnumber}{17}
+\newcommand{\RTQAnumber}{16}
+\newcommand{\NewestDate}{2026年12月7日}
+
+\newcommand{\todayarXiver}{} %今天的整理者！
+
+
+
+\begin{document}
+\begin{center}
+    \Huge\textbf{不漏arXiv：\NewestDate\footnote{感谢arXiv提供的服务.}\footnote{今天的整理者是\todayarXiver}\footnote{由于arXiv api的局限性, 实际上获取的是arXiv api给出的最近三天submit的所有论文, 和recent页面可能有一定的差异. 三个category中没有进行去重, 顺序也可能存在一定问题, 麻烦整理者自行增删.}} \\
+\end{center}
+
+\setcounter{section}{-1}
+
+\begin{center}
+    今日AG数量：\AGnumber
+    
+    今日RT \& QA数量：\RTQAnumber
+    
+\end{center}
+
+
+\section{精选}
+
+
+\section{AG}
+%AG begin
+\arxiv{2612.07904v1}{Freeness of Plane Curves and Singular Schemes of Foliations}{Aline Vilela Andrade, Arturo Fernández-Pérez}
+
+\arxiv{2612.07886v1}{Machine Learning and Toric Calabi-Yau 3-folds: Volumes, Coamoeba and Brane Tilings}{Rak-Kyeong Seong}
+
+\arxiv{2612.07842v1}{Permutahedral Classes and the Hodge-Riemann Relations for Matroids}{Spencer Backman}
+
+\arxiv{2612.07738v1}{Maximal multipoint Seshadri constants and non-polyhedral nef cones}{Antonio Laface, Luca Ugaglia}
+
+\arxiv{2612.07607v1}{Thom-Sebastiani sums for fiber products of matrix factorizations and the gluing of toric Landau-Ginzburg models}{Victor Ibrahim Santos El Adji}
+
+\arxiv{2612.07548v1}{Generalized Electrical Lie Algebras and Model Wonderful Varieties}{Zhenyu Zhou}
+
+\arxiv{2612.07513v1}{Euler Lie algebras of section rings and their Hom twists}{Geoffrey Mboya}
+
+\arxiv{2612.07478v1}{On the likelihood of likely intersections}{Gregorio Baldi, Gal Binyamini, Christopher Daw 等}
+
+\arxiv{2612.07402v1}{Chow Quotient in Toric Topology}{Matvey A. Sergeev, Semyon O. Malygin}
+
+\arxiv{2612.07360v1}{Geometric and amply tensored stability conditions on curves}{Jonas Braun}
+
+\arxiv{2612.07255v1}{Conjectures in Real Algebra and Polynomial Optimization through High Precision Semidefinite Programming}{Lorenzo Baldi, Michal Kočvara}
+
+\arxiv{2612.07241v1}{Liouville Blocks from Spectral Networks Part II: Penner-type Matrix Models and CFT-abelianisation}{Lotte Hollands, Subrabalan Murugesan}
+
+\arxiv{2612.06938v1}{The Bogomolov-Gieseker inequality for tame normal surface Deligne-Mumford stacks}{Yunfeng Jiang, Promit Kundu}
+
+\arxiv{2612.06868v1}{Connectivity and graph diameters of univariate tropical classification fans}{Zhenyu Xu, Tingbin Cao}
+
+\arxiv{2612.06795v1}{A Tropical Second Main Theorem for Hypersurfaces without Nondegeneracy}{Bo Huang, Tingbin Cao}
+
+\arxiv{2612.06713v1}{The geometry of a Verra fourfold through its Pfaffian cubic model}{Elena Sammarco}
+
+\arxiv{2612.06709v1}{Metabelian geometry of hyperbolic curves I}{Naganori Yamaguchi}
+
+%AG end
+
+\section{RT \& QA}
+%RT&QA begin
+\arxiv{2612.07769v1}{Groups with two distinct irreducible Isaacs $π$-partial character degrees}{Kaveh Dastouri, Mohsen Ghasemi}
+
+\arxiv{2612.07760v1}{Vertex operators for Schur and Schur's Q-functions via exactly solvable lattice models}{Ben Brubaker, Andrew Hardt, Christian Korff 等}
+
+\arxiv{2612.07548v1}{Generalized Electrical Lie Algebras and Model Wonderful Varieties}{Zhenyu Zhou}
+
+\arxiv{2612.07125v1}{Determining representations from type A irreducible formal characters}{Chun-Yin Hui, Jun Yu}
+
+\arxiv{2612.07014v1}{On local Bump-Friedberg integrals}{Yubo Jin, Dongwen Liu, Binyong Sun}
+
+\arxiv{2612.07011v1}{Entropy of twisted flows and of morphisms in triangulated categories}{Simion Breaz}
+
+\arxiv{2612.06982v1}{Cuspidal and Unipotent Characters of $\mathrm{GL}_n(\mathbb F_q)$}{Naihuan Jing, Yu Wu}
+
+\arxiv{2612.06895v1}{Stencil products of quivers and actions of $\ell$-complexes}{Shashank Pratap Singh}
+
+\arxiv{2612.06818v1}{Finite determinacy for two-term complexes over completed basic algebras}{Jiarui Fei, Mohamad Haerizadeh, Toshiya Yurikusa}
+
+\arxiv{2612.06809v1}{Irregular Modules, Quantum Isomonodromy, and the Irregular KZ-BPZ Correspondence}{Jie Sun}
+
+\arxiv{2612.06729v1}{The number of ones in mesh friezes of type $E_7$}{Eleonore Faber, Zahra Nazemian}
+
+\arxiv{2612.07496v1}{Quasicentral approximation properties for actions of unitary tensor categories}{Sergio Girón Pacheco, Kan Kitamura, Robert Neagu}
+
+\arxiv{2612.06982v1}{Cuspidal and Unipotent Characters of $\mathrm{GL}_n(\mathbb F_q)$}{Naihuan Jing, Yu Wu}
+
+\arxiv{2612.06895v1}{Stencil products of quivers and actions of $\ell$-complexes}{Shashank Pratap Singh}
+
+\arxiv{2612.06809v1}{Irregular Modules, Quantum Isomonodromy, and the Irregular KZ-BPZ Correspondence}{Jie Sun}
+
+\arxiv{2612.06807v1}{Globalization of partial Hopf actions in braided monoidal categories}{Fabio Calderón, Héctor Pinedo}
+
+%RT&QA end
+
+
+\end{document}
