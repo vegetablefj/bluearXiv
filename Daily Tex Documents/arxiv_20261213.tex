@@ -1,0 +1,198 @@
+\documentclass[9pt, a4paper]{article}
+% ======================
+% 基础文档设置与中文支持
+% ======================
+\usepackage{geometry}           % 页面布局控制（边距、纸张大小等）
+\geometry{scale=0.75}
+\usepackage{setspace}           % 行间距控制
+\usepackage{fontspec}           % 高级字体控制
+\usepackage{xeCJK}              % 中文字体支持
+\usepackage{ctex}               % 完整中文支持
+\usepackage{CJKutf8}            % UTF-8编码支持（备用）
+\usepackage{zhnumber}           % 中文数字转换
+
+% ======================
+% 数学相关包
+% ======================
+\usepackage{amsmath}            % 基础数学公式（矩阵、多行公式等）
+\usepackage{amssymb}            % 扩展数学符号
+\usepackage{amsthm}             % 定理环境定制
+\usepackage{mathtools}          % amsmath的增强版（矩阵、符号等）
+\usepackage{mathrsfs}           % 提供花体字母
+\usepackage{latexsym}           % 特殊数学符号
+\usepackage{stmaryrd}            % 额外数学符号
+
+% ======================
+% 图形与绘图
+% ======================
+\usepackage{graphicx}           % 图片插入（\includegraphics）
+\usepackage{tikz}               % 矢量绘图核心包
+\usepackage{tikz-cd}            % 交换图绘制（范畴论）
+%\usepackage{quiver}             
+
+% ======================
+% 参考文献与引用
+% ======================
+\usepackage[authoryear]{natbib} % 作者-年份引用格式
+\usepackage{etoolbox}           % 参考文献工具（定制bib样式）
+
+% ======================
+% 超链接与交互
+% ======================
+\usepackage{xcolor}             % 颜色支持（链接着色）
+\usepackage{hyperref}           % 超链接/书签（需最后加载）
+\hypersetup{                    % hyperref配置
+    colorlinks=true,            % 彩色链接而非方框
+    citecolor=green,            % 引用颜色
+    urlcolor=red,               % 外部URL颜色
+    bookmarksnumbered=true      % 书签显示章节编号
+}
+\usepackage{cleveref}           % 智能引用（\cref自动识别类型）
+
+% ======================
+% 列表与布局增强
+% ======================
+\usepackage{enumitem}           % 列表定制（间距、标签等）
+\usepackage{fancyhdr}           % 页眉页脚定制
+\usepackage{lmodern}            % 拉丁现代字体（矢量字体）
+
+% ======================
+% 其他工具
+% ======================
+\usepackage{pdfpages} 
+
+% 定理环境样式
+\theoremstyle{plain}
+\newtheorem{theorem}{定理}
+\newtheorem{lemma}[theorem]{引理}
+\newtheorem{corollary}[theorem]{推论}
+\newtheorem{proposition}[theorem]{命题}
+
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{定义}
+\newtheorem{example}[theorem]{示例}
+\newtheorem{remark}[theorem]{注记}
+
+\theoremstyle{remark}
+
+% 自定义命令
+\definecolor{arxivblue}{RGB}{0, 102, 204}
+\newcommand{\arxiv}[3]{\href{https://arxiv.org/abs/#1}{#1}, \textbf{\textcolor{arxivblue}{#2}}, #3}
+\newcommand{\AGnumber}{23}
+\newcommand{\RTQAnumber}{18}
+\newcommand{\NewestDate}{2026年12月13日}
+
+\newcommand{\todayarXiver}{} %今天的整理者！
+
+
+
+\begin{document}
+\begin{center}
+    \Huge\textbf{不漏arXiv：\NewestDate\footnote{感谢arXiv提供的服务.}\footnote{今天的整理者是\todayarXiver}\footnote{由于arXiv api的局限性, 实际上获取的是arXiv api给出的最近三天submit的所有论文, 和recent页面可能有一定的差异. 三个category中没有进行去重, 顺序也可能存在一定问题, 麻烦整理者自行增删.}} \\
+\end{center}
+
+\setcounter{section}{-1}
+
+\begin{center}
+    今日AG数量：\AGnumber
+    
+    今日RT \& QA数量：\RTQAnumber
+    
+\end{center}
+
+
+\section{精选}
+
+
+\section{AG}
+%AG begin
+\arxiv{2612.17279v1}{Nonvarying and varying strata of Abelian differentials}{Dawei Chen}
+
+\arxiv{2612.17214v1}{q-Mullineux involution from quantum monodromy}{Galyna Dobrovolska, Eugene Gorsky, Andrey Smirnov}
+
+\arxiv{2612.17202v1}{On the gonality of unicuspidal monomial curves}{Lia Feital, Naamã Galdino, Átila Souza}
+
+\arxiv{2612.17090v1}{Cluster realization of $q$-Painlevé symmetries revisited}{Yuma Mizuno}
+
+\arxiv{2612.17045v1}{On the cohomology of the Quot schemes of zero-dimensional quotients on curves}{Woonam Lim, Dragos Oprea}
+
+\arxiv{2612.17021v1}{Eisenstein sheaves, Hall categories, and Canonical bases}{Jiangfan Yuan}
+
+\arxiv{2612.16949v1}{Tangent spaces of smooth Schubert varieties}{Jaehyun Hong, Donggun Lee, Eunjeong Lee}
+
+\arxiv{2612.16798v1}{Hooley's hypothesis R* Beyond the Pólya-Vinogradov Barrier: uniform square-root cancellation via dipole energy, SL4-monodromy, and direct moment estimates}{Hamed Ebadi}
+
+\arxiv{2612.16788v1}{Twisted intersection cohomology of arrangement Schubert varieties}{Tom Braden, Shuo Lin}
+
+\arxiv{2612.16712v1}{Multiplier lengths of rational maps and finitely generated fields}{Geng-Rui Zhang}
+
+\arxiv{2612.16658v1}{A short exposition on $\mathbb{A}^2$-fibrations and locally trivial $\mathbb{A}^2$-forms}{Parnashree Ghosh}
+
+\arxiv{2612.16531v1}{Cuspic representation of class-three curves and the attainment problem for numerical ranges}{Petr Blaschke}
+
+\arxiv{2612.16495v1}{Lower bounds for determinantal complexity via affine linear subspaces and Hessian rank loci}{Jeong-Hoon Ju}
+
+\arxiv{2612.16486v1}{Rationality and Galois symmetries in Open-closed Gromov-Witten-Floer theories}{Kenji Fukaya}
+
+\arxiv{2612.16413v1}{Hilbert schemes, Chern characters of tangent bundles, and quasimodular forms}{Zhi-Lan Wang, Jian Zhou}
+
+\arxiv{2612.16408v1}{The Specht property of the Burnside variety of exponent four}{Yilin Zhou, Zidong Gao}
+
+\arxiv{2612.16372v1}{Prime Fano fourfolds having a torus action with a fixed component of dimension at least two}{Nicholas Lindsay}
+
+\arxiv{2612.16086v1}{Numerical Classification and K-Stability of Weighted del Pezzo Surfaces}{Dasol Jeong, In-Kyun Kim, Joonyeong Won}
+
+\arxiv{2612.16072v1}{Local Fundamental Group Schemes Of Frobenius-Split Varieties}{Lingguang Li, Guangan Liu}
+
+\arxiv{2612.16061v1}{Computing a Chow Ring that is not generated by Chern Classes}{Alexander Ziegler}
+
+\arxiv{2612.16028v1}{$\mathbb{Q}$-Gorenstein smoothings of quotient-cusp singularities}{Heesang Park, Dongsoo Shin}
+
+\arxiv{2612.16025v1}{Smoothing components of normal surface singularities and Kollár's conjecture}{Heesang Park, Dongsoo Shin}
+
+\arxiv{2612.15951v1}{Multidirectional Middle Convolution and Gauss--Manin Connections via Lie Algebra Cohomology}{Kazuki Hiroe}
+
+%AG end
+
+\section{RT \& QA}
+%RT&QA begin
+\arxiv{2612.17214v1}{q-Mullineux involution from quantum monodromy}{Galyna Dobrovolska, Eugene Gorsky, Andrey Smirnov}
+
+\arxiv{2612.17095v1}{Quasifinite modules for polynomial ideals of differential operators on the circle}{Haibo Chen, Yang Chen, Yongtao Liu 等}
+
+\arxiv{2612.17021v1}{Eisenstein sheaves, Hall categories, and Canonical bases}{Jiangfan Yuan}
+
+\arxiv{2612.17002v1}{VOA realization of modular subcategories and a ribbon obstruction}{Binghui Li, Jianqi Liu}
+
+\arxiv{2612.16949v1}{Tangent spaces of smooth Schubert varieties}{Jaehyun Hong, Donggun Lee, Eunjeong Lee}
+
+\arxiv{2612.16844v1}{Extremal time-frequency representations for Lieb's uncertainty principle}{Karlheinz Gröchenig, Fabio Nicola, Irina Shafkulovska}
+
+\arxiv{2612.16767v1}{Quantum and $\imath$quantum dualities for metaplectic Gelfand--Graev spaces}{Valentin Buciumas}
+
+\arxiv{2612.16242v1}{Generators and Freeness of the Supercenter of the Universal Enveloping Algebra of $\mathfrak{q}(n)$ in Odd Characteristic}{Zhiyang Tan}
+
+\arxiv{2612.15975v1}{Character degrees, generators, and exponents of finite p-groups}{Qian Yang, Yong Yang}
+
+\arxiv{2612.15957v1}{Twisted adjoint $p$-adic $L$-function for ordinary families on unitary groups}{Zheng Wang}
+
+\arxiv{2612.15951v1}{Multidirectional Middle Convolution and Gauss--Manin Connections via Lie Algebra Cohomology}{Kazuki Hiroe}
+
+\arxiv{2612.17214v1}{q-Mullineux involution from quantum monodromy}{Galyna Dobrovolska, Eugene Gorsky, Andrey Smirnov}
+
+\arxiv{2612.17002v1}{VOA realization of modular subcategories and a ribbon obstruction}{Binghui Li, Jianqi Liu}
+
+\arxiv{2612.16867v1}{$p$-adic pentagon identity and state integrals on ideal triangulations}{Ilmar Gahramanov, Firdevs Karakus}
+
+\arxiv{2612.16767v1}{Quantum and $\imath$quantum dualities for metaplectic Gelfand--Graev spaces}{Valentin Buciumas}
+
+\arxiv{2612.16475v1}{Every finite-dimensional Lie algebra is a deformation of the abelian Lie algebra}{A. L. Agore}
+
+\arxiv{2612.16352v1}{On the strong irreducibility of positive representations}{Ivan Ip, Hongze Tan}
+
+\arxiv{2612.16197v1}{Regularity of vertex operator algebras and their fixed-point subalgebras}{Jiancai Sun, Ruochen Yang}
+
+%RT&QA end
+
+
+\end{document}
