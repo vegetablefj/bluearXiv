@@ -1,0 +1,192 @@
+\documentclass[9pt, a4paper]{article}
+% ======================
+% 基础文档设置与中文支持
+% ======================
+\usepackage{geometry}           % 页面布局控制（边距、纸张大小等）
+\geometry{scale=0.75}
+\usepackage{setspace}           % 行间距控制
+\usepackage{fontspec}           % 高级字体控制
+\usepackage{xeCJK}              % 中文字体支持
+\usepackage{ctex}               % 完整中文支持
+\usepackage{CJKutf8}            % UTF-8编码支持（备用）
+\usepackage{zhnumber}           % 中文数字转换
+
+% ======================
+% 数学相关包
+% ======================
+\usepackage{amsmath}            % 基础数学公式（矩阵、多行公式等）
+\usepackage{amssymb}            % 扩展数学符号
+\usepackage{amsthm}             % 定理环境定制
+\usepackage{mathtools}          % amsmath的增强版（矩阵、符号等）
+\usepackage{mathrsfs}           % 提供花体字母
+\usepackage{latexsym}           % 特殊数学符号
+\usepackage{stmaryrd}            % 额外数学符号
+
+% ======================
+% 图形与绘图
+% ======================
+\usepackage{graphicx}           % 图片插入（\includegraphics）
+\usepackage{tikz}               % 矢量绘图核心包
+\usepackage{tikz-cd}            % 交换图绘制（范畴论）
+%\usepackage{quiver}             
+
+% ======================
+% 参考文献与引用
+% ======================
+\usepackage[authoryear]{natbib} % 作者-年份引用格式
+\usepackage{etoolbox}           % 参考文献工具（定制bib样式）
+
+% ======================
+% 超链接与交互
+% ======================
+\usepackage{xcolor}             % 颜色支持（链接着色）
+\usepackage{hyperref}           % 超链接/书签（需最后加载）
+\hypersetup{                    % hyperref配置
+    colorlinks=true,            % 彩色链接而非方框
+    citecolor=green,            % 引用颜色
+    urlcolor=red,               % 外部URL颜色
+    bookmarksnumbered=true      % 书签显示章节编号
+}
+\usepackage{cleveref}           % 智能引用（\cref自动识别类型）
+
+% ======================
+% 列表与布局增强
+% ======================
+\usepackage{enumitem}           % 列表定制（间距、标签等）
+\usepackage{fancyhdr}           % 页眉页脚定制
+\usepackage{lmodern}            % 拉丁现代字体（矢量字体）
+
+% ======================
+% 其他工具
+% ======================
+\usepackage{pdfpages} 
+
+% 定理环境样式
+\theoremstyle{plain}
+\newtheorem{theorem}{定理}
+\newtheorem{lemma}[theorem]{引理}
+\newtheorem{corollary}[theorem]{推论}
+\newtheorem{proposition}[theorem]{命题}
+
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{定义}
+\newtheorem{example}[theorem]{示例}
+\newtheorem{remark}[theorem]{注记}
+
+\theoremstyle{remark}
+
+% 自定义命令
+\definecolor{arxivblue}{RGB}{0, 102, 204}
+\newcommand{\arxiv}[3]{\href{https://arxiv.org/abs/#1}{#1}, \textbf{\textcolor{arxivblue}{#2}}, #3}
+\newcommand{\AGnumber}{20}
+\newcommand{\RTQAnumber}{18}
+\newcommand{\NewestDate}{2026年12月14日}
+
+\newcommand{\todayarXiver}{} %今天的整理者！
+
+
+
+\begin{document}
+\begin{center}
+    \Huge\textbf{不漏arXiv：\NewestDate\footnote{感谢arXiv提供的服务.}\footnote{今天的整理者是\todayarXiver}\footnote{由于arXiv api的局限性, 实际上获取的是arXiv api给出的最近三天submit的所有论文, 和recent页面可能有一定的差异. 三个category中没有进行去重, 顺序也可能存在一定问题, 麻烦整理者自行增删.}} \\
+\end{center}
+
+\setcounter{section}{-1}
+
+\begin{center}
+    今日AG数量：\AGnumber
+    
+    今日RT \& QA数量：\RTQAnumber
+    
+\end{center}
+
+
+\section{精选}
+
+
+\section{AG}
+%AG begin
+\arxiv{2612.19016v1}{Algebraic families of non-conjugate maximal tori}{Sergei Gaifullin}
+
+\arxiv{2612.19010v1}{Retract rationality, $R$-equivalence and weak approximation in semisimple simply connected groups}{Anand Sawant}
+
+\arxiv{2612.18992v1}{Tau functions in the dimer model}{Tomas Berggren, Alexei Borodin, Terrence George}
+
+\arxiv{2612.18955v1}{Smooth Monge-Ampère solutions in big cohomology classes}{Antonio Trusiani}
+
+\arxiv{2612.18924v1}{Exotic affine varieties and SYZ mirror symmetry}{Denis Auroux, Shaoyun Bai, Daniel Pomerleano}
+
+\arxiv{2612.18919v1}{Connecting orbits in spherical varieties over arbitrary fields via one-parameter subgroups}{Dmitry A. Timashev, Vladimir S. Zhgoon}
+
+\arxiv{2612.18910v1}{Grand orbits of endomorphisms of $(\mathbb P^1)^d$}{Fedor Pakovich}
+
+\arxiv{2612.18883v1}{Elementary Proof of Nagata's Inequality for Plane Curves in Arbitrary Characteristic}{Ryutaroh Matsumoto}
+
+\arxiv{2612.18848v1}{Projective normality of GIT quotients of minimal Schubert varieties in $G_{3,n}$}{Arkadev Ghosh}
+
+\arxiv{2612.18835v1}{A nonnegative formula for Schubert structure constants}{Hunter Spink, Vasu Tewari}
+
+\arxiv{2612.18805v1}{Lie formality of matrix algebras detects associative formality}{Marco Manetti}
+
+\arxiv{2612.18716v1}{graded obstructions to multiplicative roots of formal power series and applications to spectral splitting}{Motaz Mokatren}
+
+\arxiv{2612.18689v1}{Parabolic Lie algebroid connections in higher dimensions}{Sujoy Chakraborty, Jagadish Pine}
+
+\arxiv{2612.18546v1}{On the cone conjecture and boundedness of rationally connected pairs}{Fulin Xu}
+
+\arxiv{2612.18526v1}{Shifting numbers of positive products of spherical twists on K3 surfaces}{Zi Wang}
+
+\arxiv{2612.18281v1}{From polynomial abc to Campana's Orbifold Mordell Conjecture}{Sièna van Schaick}
+
+\arxiv{2612.18123v1}{Strong identities and vector bundles of genus-one coinvariants for admissible affine vertex algebras}{Viktor Alekseev, Jianqi Liu}
+
+\arxiv{2612.18104v1}{The moduli of curves is stably rational for $g\leq 10$}{Ángel David Ríos Ortiz}
+
+\arxiv{2612.18009v1}{Griffiths' defect relation for tropical and exponential-sum-type maps of any source dimension}{Tingbin Cao}
+
+\arxiv{2612.17798v1}{The weights of Brieskorn-Pham singularities are abstract bi-Lipschitz invariants}{Alexandre Fernades, Davi Lopes Medeiros, José Edson Sampaio}
+
+%AG end
+
+\section{RT \& QA}
+%RT&QA begin
+\arxiv{2612.18923v1}{Simple connectedness and the first Hochschild cohomology of tame algebras: two counterexamples}{Egor Ignatev}
+
+\arxiv{2612.18898v1}{Combinatorial reciprocity for coinvariant rings}{Sutanay Bhattacharya, John Lentfer}
+
+\arxiv{2612.18603v1}{The local Langlands correspondence for tamely ramified groups}{Manish Mishra}
+
+\arxiv{2612.18559v1}{Grounded partitions of type $A_n^{(1)}$ at level $\ell$, Andrews-Gordon type identities and cylindric partitions}{Benedek Dombos, Jehanne Dousse, Jihyeug Jang}
+
+\arxiv{2612.18361v1}{Finitistic dimensions of affine cellular Artin algebras}{Liang Chen, Zhenxian Chen, Yongyi Wen 等}
+
+\arxiv{2612.18204v1}{A sharp analytic Dixmier-Malliavin theorem}{Heiko Gimperlein, Bernhard Krötz}
+
+\arxiv{2612.18202v1}{Lower bounds for matrix coefficients on a real reductive group with applications}{Heiko Gimperlein, Bernhard Krötz}
+
+\arxiv{2612.18123v1}{Strong identities and vector bundles of genus-one coinvariants for admissible affine vertex algebras}{Viktor Alekseev, Jianqi Liu}
+
+\arxiv{2612.18099v1}{Balancing flows on total stability conditions for Dynkin quivers}{Yu-Wei Fan, Zhe Han, Yu Qiu 等}
+
+\arxiv{2612.18805v1}{Lie formality of matrix algebras detects associative formality}{Marco Manetti}
+
+\arxiv{2612.18585v1}{Galois Extensions of Étale Algebras in Braided Fusion Categories}{Justin Greenough}
+
+\arxiv{2612.18465v1}{Simple Drinfeld Centers from ADE Composites of Fibonacci Categories}{Huixuan He, Zhengwei Liu}
+
+\arxiv{2612.18346v1}{The Impact of Admissibility Conditions in Non-semisimple Skein Theory}{Jennifer Brown, Benjamin Haïoun}
+
+\arxiv{2612.18123v1}{Strong identities and vector bundles of genus-one coinvariants for admissible affine vertex algebras}{Viktor Alekseev, Jianqi Liu}
+
+\arxiv{2612.18069v1}{The canonical genus of Whitehead doubles of prime alternating knots}{Avishy Carmi}
+
+\arxiv{2612.18068v1}{Additive-multiplicative double Poisson vertex algebras}{Zhuyang Li}
+
+\arxiv{2612.17956v1}{Nil Seifert manifolds and $K(π,1)$ spaces for double affine braid groups of type $\mathrm{GL}_n$}{Bogdan Ion, Eve Roller}
+
+\arxiv{2612.17859v1}{Grothendieck Rings of Yetter-Drinfeld Modules over Fractional Infinite-Dimensional Taft Algebras}{Yiwei Zheng}
+
+%RT&QA end
+
+
+\end{document}
