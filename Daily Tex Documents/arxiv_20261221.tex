@@ -1,0 +1,212 @@
+\documentclass[9pt, a4paper]{article}
+% ======================
+% 基础文档设置与中文支持
+% ======================
+\usepackage{geometry}           % 页面布局控制（边距、纸张大小等）
+\geometry{scale=0.75}
+\usepackage{setspace}           % 行间距控制
+\usepackage{fontspec}           % 高级字体控制
+\usepackage{xeCJK}              % 中文字体支持
+\usepackage{ctex}               % 完整中文支持
+\usepackage{CJKutf8}            % UTF-8编码支持（备用）
+\usepackage{zhnumber}           % 中文数字转换
+
+% ======================
+% 数学相关包
+% ======================
+\usepackage{amsmath}            % 基础数学公式（矩阵、多行公式等）
+\usepackage{amssymb}            % 扩展数学符号
+\usepackage{amsthm}             % 定理环境定制
+\usepackage{mathtools}          % amsmath的增强版（矩阵、符号等）
+\usepackage{mathrsfs}           % 提供花体字母
+\usepackage{latexsym}           % 特殊数学符号
+\usepackage{stmaryrd}            % 额外数学符号
+
+% ======================
+% 图形与绘图
+% ======================
+\usepackage{graphicx}           % 图片插入（\includegraphics）
+\usepackage{tikz}               % 矢量绘图核心包
+\usepackage{tikz-cd}            % 交换图绘制（范畴论）
+%\usepackage{quiver}             
+
+% ======================
+% 参考文献与引用
+% ======================
+\usepackage[authoryear]{natbib} % 作者-年份引用格式
+\usepackage{etoolbox}           % 参考文献工具（定制bib样式）
+
+% ======================
+% 超链接与交互
+% ======================
+\usepackage{xcolor}             % 颜色支持（链接着色）
+\usepackage{hyperref}           % 超链接/书签（需最后加载）
+\hypersetup{                    % hyperref配置
+    colorlinks=true,            % 彩色链接而非方框
+    citecolor=green,            % 引用颜色
+    urlcolor=red,               % 外部URL颜色
+    bookmarksnumbered=true      % 书签显示章节编号
+}
+\usepackage{cleveref}           % 智能引用（\cref自动识别类型）
+
+% ======================
+% 列表与布局增强
+% ======================
+\usepackage{enumitem}           % 列表定制（间距、标签等）
+\usepackage{fancyhdr}           % 页眉页脚定制
+\usepackage{lmodern}            % 拉丁现代字体（矢量字体）
+
+% ======================
+% 其他工具
+% ======================
+\usepackage{pdfpages} 
+
+% 定理环境样式
+\theoremstyle{plain}
+\newtheorem{theorem}{定理}
+\newtheorem{lemma}[theorem]{引理}
+\newtheorem{corollary}[theorem]{推论}
+\newtheorem{proposition}[theorem]{命题}
+
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{定义}
+\newtheorem{example}[theorem]{示例}
+\newtheorem{remark}[theorem]{注记}
+
+\theoremstyle{remark}
+
+% 自定义命令
+\definecolor{arxivblue}{RGB}{0, 102, 204}
+\newcommand{\arxiv}[3]{\href{https://arxiv.org/abs/#1}{#1}, \textbf{\textcolor{arxivblue}{#2}}, #3}
+\newcommand{\AGnumber}{34}
+\newcommand{\RTQAnumber}{14}
+\newcommand{\NewestDate}{2026年12月21日}
+
+\newcommand{\todayarXiver}{} %今天的整理者！
+
+
+
+\begin{document}
+\begin{center}
+    \Huge\textbf{不漏arXiv：\NewestDate\footnote{感谢arXiv提供的服务.}\footnote{今天的整理者是\todayarXiver}\footnote{由于arXiv api的局限性, 实际上获取的是arXiv api给出的最近三天submit的所有论文, 和recent页面可能有一定的差异. 三个category中没有进行去重, 顺序也可能存在一定问题, 麻烦整理者自行增删.}} \\
+\end{center}
+
+\setcounter{section}{-1}
+
+\begin{center}
+    今日AG数量：\AGnumber
+    
+    今日RT \& QA数量：\RTQAnumber
+    
+\end{center}
+
+
+\section{精选}
+
+
+\section{AG}
+%AG begin
+\arxiv{2612.31323v1}{Rationality of Verra fourfolds via Fano fourfolds of type K3-29}{Augustinas Jacovskis, Reinder Meinsma, Riccardo Moschetti}
+
+\arxiv{2612.31302v1}{The Mori cones of the minimal models of the Schoen threefolds}{Cécile Gachet, Long Wang}
+
+\arxiv{2612.31285v1}{The stable rank conjecture of Rognes is false}{Alexander Kupers, Ismael Sierra}
+
+\arxiv{2612.31271v1}{A hyperplane decomposition formula for equivariant oriented motives}{Evan Marth, Rui Xiong, Kirill Zainoulline}
+
+\arxiv{2612.31261v1}{Mirrors of Reid's pagodas from five-brane webs with seven-branes}{Andrés Collinucci}
+
+\arxiv{2612.31252v1}{Finiteness of logarithmic Hitchin systems of fixed dimension}{Victor Alekseev}
+
+\arxiv{2612.31220v1}{HK density function and nonmembers of the tight closure}{V. Trivedi, K. I. Watanabe}
+
+\arxiv{2612.31215v1}{A rank bound for the automorphism group of smooth complete varieties of Picard number one}{Marco Ghirlanda, Jürgen Hausen}
+
+\arxiv{2612.31212v1}{Automorphisms and Torelli theorems for Hilbert squares and cubes}{Supravat Sarkar}
+
+\arxiv{2612.31211v1}{Topology of spatiotemporal trajectories}{Katherine Benjamin, Oliver Gäfvert, Hamid Rahkooy 等}
+
+\arxiv{2612.31187v1}{Spinor measures and the geometry of odd moduli}{Mauricio Corrêa, Ron Donagi, Simone Noja}
+
+\arxiv{2612.31087v1}{On some non-basic moduli spaces of $p$-adic Shtukas}{Junwei Wu}
+
+\arxiv{2612.31066v1}{Osculatory Depth and Contact Loci of Multiqubit States}{Charlie Petitjean, Frédéric Holweck}
+
+\arxiv{2612.30994v1}{Termination of flips for uniruled generalized log canonical pairs with positive dimensional maximal rationally connected fibration}{Phan Quoc Bao Tran}
+
+\arxiv{2612.30938v1}{O'Grady's tenfolds with a reflective Néron-Severi lattice of maximal rank}{Andrey Soldatenkov}
+
+\arxiv{2612.30925v1}{Generic Equality of Symmetric and Partially Symmetric Ranks for Third-Order Complex Symmetric Tensors}{Jianze Li}
+
+\arxiv{2612.30912v1}{Homological mirror symmetry for theta divisors}{Haniya Azam, Catherine Cannizzo, Heather Lee 等}
+
+\arxiv{2612.30846v1}{Fibered surfaces associated to some regular non-smooth curves in characteristic $2$}{Cesar Hilario, Quentin Posva}
+
+\arxiv{2612.30692v1}{Equivariant vector bundles with and without moduli}{Laurent Manivel, André Hirschowitz}
+
+\arxiv{2612.30685v1}{Fargues-Rapoport conjecture for general $p$-adic period domains in the non-basic case}{Junwei Wu}
+
+\arxiv{2612.30674v1}{Birational maps to degenerate symplectic Grassmannians}{Yoni Katzuv}
+
+\arxiv{2612.30486v1}{Left continuity of Hodge ideals for weighted homogeneous isolated singularities}{Mingyi Zhang}
+
+\arxiv{2612.30474v1}{Galois representations of superelliptic curves II}{Elisa Lorenzo García, Ariel Pacetti}
+
+\arxiv{2612.30457v1}{On the unboundedness of Orlov spectra}{Shihao Ma, Yuqi Tu, Song Yang}
+
+\arxiv{2612.30386v1}{Eight lines on a Del Pezzo surface of degree 1 that are concurrent in a non-torsion point}{Ronald van Luijk, Victor de Vries}
+
+\arxiv{2612.30323v1}{On the limiting behavior of categorical enumerative invariants}{Andrei Caldararu, Bohan Fang, Junwu Tu}
+
+\arxiv{2612.30259v1}{Smooth toric Schubert varieties in partial flag varieties of type $A$}{Inseo Kim, Eunjeong Lee}
+
+\arxiv{2612.30172v1}{Lift-independency of \texorpdfstring{$p$}{p}-adic Simpson correspondence}{Xiangyu Pan, Jiahong Yu}
+
+\arxiv{2612.30151v1}{Products of ${\rm U}(n)$ as Lagrangian submanifolds in Grassmannians}{Nikolay A. Tyurin}
+
+\arxiv{2612.30087v1}{Ellia's conjecture on uniform vector bundles on projective space}{Rong Du, Yun Gao, Dazhi Zhang}
+
+\arxiv{2612.30027v1}{The volume of foliations induced by non-isotrivial hyperelliptic fibrations}{Xin Lü, Jinhao Zhang}
+
+\arxiv{2612.29872v1}{On the classification of topological toric surfaces and almost complex structures}{Amin Gholampour, Zengrui Han, Tristan Hübsch}
+
+\arxiv{2612.29849v1}{Differential forms on $F$-singularities}{Tatsuro Kawakami}
+
+\arxiv{2612.29848v1}{Endomorphisms and higher Du Bois singularities}{Tatsuro Kawakami, Jakub Witaszek, Shou Yoshikawa}
+
+%AG end
+
+\section{RT \& QA}
+%RT&QA begin
+\arxiv{2612.31224v1}{Brauer's Problem 41 and character conductors}{Baoyu Zhang}
+
+\arxiv{2612.31056v1}{Dirac series of the split real group $E_{8(8)}$}{Lingen Ding, Yihao Ding, Yongzhi Luan 等}
+
+\arxiv{2612.30674v1}{Birational maps to degenerate symplectic Grassmannians}{Yoni Katzuv}
+
+\arxiv{2612.30596v1}{Dual canonical bases of iquantum groups II: braid group symmetries}{Ming Lu, Zhuoyi Zhao, Xujie Zhou}
+
+\arxiv{2612.30381v1}{Normal subgroups and hyperfocal subalgebras at odd primes}{Xueqin Hu, Kun Zhang, Yuanyang Zhou}
+
+\arxiv{2612.30294v1}{Restriction functors and abelian envelopes for cobordism categories}{Johannes Flake, Robert Laugwitz, Sebastian Posur}
+
+\arxiv{2612.30262v1}{Vector-Valued Gelfand-Kazhdan Criterion and Its Applications}{Yixiang Weng}
+
+\arxiv{2612.30192v1}{Hesselink strata and closure orders in exceptional groups and Lie algebras}{Alexander Premet, Adam R. Thomas}
+
+\arxiv{2612.30013v1}{Classification of integrable representations for extended affine Lie algebras coordinated by quantum tori}{Xin Huang, Ruling Zhou}
+
+\arxiv{2612.31353v1}{The generalized Landau paradigm for quasi-local algebras}{Corey Jones}
+
+\arxiv{2612.31076v1}{The double category of quantum functions and relations}{Adina Goldberg}
+
+\arxiv{2612.30596v1}{Dual canonical bases of iquantum groups II: braid group symmetries}{Ming Lu, Zhuoyi Zhao, Xujie Zhou}
+
+\arxiv{2612.30309v1}{Rationality and higher Zhu algebras of $L(\frac{1}{2},0)$ in characteristic $7$}{Haihua Huang}
+
+\arxiv{2612.30084v1}{Hopf Algebra Structures on Localizations of Bialgebras by Manin's Method}{Yujie Gao, Shilin Yang}
+
+%RT&QA end
+
+
+\end{document}
