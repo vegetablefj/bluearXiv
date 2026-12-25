@@ -1,0 +1,512 @@
+\documentclass[9pt, a4paper]{article}
+% ======================
+% 基础文档设置与中文支持
+% ======================
+\usepackage{geometry}           % 页面布局控制（边距、纸张大小等）
+\geometry{scale=0.75}
+\usepackage{setspace}           % 行间距控制
+\usepackage{fontspec}           % 高级字体控制
+\usepackage{xeCJK}              % 中文字体支持
+\usepackage{ctex}               % 完整中文支持
+\usepackage{CJKutf8}            % UTF-8编码支持（备用）
+\usepackage{zhnumber}           % 中文数字转换
+
+% ======================
+% 数学相关包
+% ======================
+\usepackage{amsmath}            % 基础数学公式（矩阵、多行公式等）
+\usepackage{amssymb}            % 扩展数学符号
+\usepackage{amsthm}             % 定理环境定制
+\usepackage{mathtools}          % amsmath的增强版（矩阵、符号等）
+\usepackage{mathrsfs}           % 提供花体字母
+\usepackage{latexsym}           % 特殊数学符号
+\usepackage{stmaryrd}            % 额外数学符号
+
+% ======================
+% 图形与绘图
+% ======================
+\usepackage{graphicx}           % 图片插入（\includegraphics）
+\usepackage{tikz}               % 矢量绘图核心包
+\usepackage{tikz-cd}            % 交换图绘制（范畴论）
+%\usepackage{quiver}             
+
+% ======================
+% 参考文献与引用
+% ======================
+\usepackage[authoryear]{natbib} % 作者-年份引用格式
+\usepackage{etoolbox}           % 参考文献工具（定制bib样式）
+
+% ======================
+% 超链接与交互
+% ======================
+\usepackage{xcolor}             % 颜色支持（链接着色）
+\usepackage{hyperref}           % 超链接/书签（需最后加载）
+\hypersetup{                    % hyperref配置
+    colorlinks=true,            % 彩色链接而非方框
+    citecolor=green,            % 引用颜色
+    urlcolor=red,               % 外部URL颜色
+    bookmarksnumbered=true      % 书签显示章节编号
+}
+\usepackage{cleveref}           % 智能引用（\cref自动识别类型）
+
+% ======================
+% 列表与布局增强
+% ======================
+\usepackage{enumitem}           % 列表定制（间距、标签等）
+\usepackage{fancyhdr}           % 页眉页脚定制
+\usepackage{lmodern}            % 拉丁现代字体（矢量字体）
+
+% ======================
+% 其他工具
+% ======================
+\usepackage{pdfpages} 
+
+% 定理环境样式
+\theoremstyle{plain}
+\newtheorem{theorem}{定理}
+\newtheorem{lemma}[theorem]{引理}
+\newtheorem{corollary}[theorem]{推论}
+\newtheorem{proposition}[theorem]{命题}
+
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{定义}
+\newtheorem{example}[theorem]{示例}
+\newtheorem{remark}[theorem]{注记}
+
+\theoremstyle{remark}
+
+% 自定义命令
+\definecolor{arxivblue}{RGB}{0, 102, 204}
+\newcommand{\arxiv}[3]{\href{https://arxiv.org/abs/#1}{#1}, \textbf{\textcolor{arxivblue}{#2}}, #3}
+\newcommand{\AGnumber}{100}
+\newcommand{\RTQAnumber}{98}
+\newcommand{\NewestDate}{2026年12月25日}
+
+\newcommand{\todayarXiver}{} %今天的整理者！
+
+
+
+\begin{document}
+\begin{center}
+    \Huge\textbf{不漏arXiv：\NewestDate\footnote{感谢arXiv提供的服务.}\footnote{今天的整理者是\todayarXiver}\footnote{由于arXiv api的局限性, 实际上获取的是arXiv api给出的最近三天submit的所有论文, 和recent页面可能有一定的差异. 三个category中没有进行去重, 顺序也可能存在一定问题, 麻烦整理者自行增删.}} \\
+\end{center}
+
+\setcounter{section}{-1}
+
+\begin{center}
+    今日AG数量：\AGnumber
+    
+    今日RT \& QA数量：\RTQAnumber
+    
+\end{center}
+
+
+\section{精选}
+
+
+\section{AG}
+%AG begin
+\arxiv{2612.41407v1}{The section conjecture over function fields of powers of curves}{Ma Luo, Tatsunari Watanabe}
+
+\arxiv{2612.41353v1}{On Numerically Flat Bundles on GIT Quotients}{Arjun Paul}
+
+\arxiv{2612.41236v1}{Categorical Torelli theorems for phantom categories on surfaces of general type}{Xun Lin, Shizhuo Zhang}
+
+\arxiv{2612.41199v1}{Periods and central $L$-derivatives for unitary groups}{Congling Qiu}
+
+\arxiv{2612.41177v1}{Birational equivalence of non-rectifiable lines}{Jérémy Blanc, Parnashree Ghosh}
+
+\arxiv{2612.41117v1}{Optimal Rank-Metric Codes with Rank-Locality from Drinfeld Modules}{Haojie Chen, Chuangqiang Hu, Guorui Ma}
+
+\arxiv{2612.41094v1}{Brylinski-Kostant filtrations and short $q$-analogues of weight multiplicity}{Wen-Wei Li}
+
+\arxiv{2612.41021v1}{Negut's composition-series and purity conjectures for quantum loop algebras}{Haibo Chen, Yucai Su, Ying Xu}
+
+\arxiv{2612.40986v1}{A fake quadric with finite fundamental group}{Lev Borisov, Carlos Rito}
+
+\arxiv{2612.40983v1}{Tate-stable equivalence of motives}{Hsueh-Yung Lin, Pavel Sechin, Evgeny Shinder}
+
+\arxiv{2612.40945v1}{A Torelli theorem for the moduli space of framed Higgs bundles}{Sudarshan Gurjar, Marina Logares}
+
+\arxiv{2612.40929v1}{Classification of Fano Manifolds with Nef Tangent Bundle}{Tianshu Jiang, Jiayu Li}
+
+\arxiv{2612.40928v1}{Skein modules via perverse sheaves}{Sam Gunningham, Pavel Safronov}
+
+\arxiv{2612.40889v1}{Projectively induced Kähler--Einstein threefolds}{Ching-Hsien Lee}
+
+\arxiv{2612.40882v1}{A classification of simple K-equivalences by roof type}{Marco Rampazzo, Nantao Zhang}
+
+\arxiv{2612.40795v1}{Orbifold degenerations of del Pezzo surfaces}{Joaquín Moraga, Juan Pablo Zúñiga}
+
+\arxiv{2612.40768v1}{A Tropical Linear Approximation Framework and the Tropical Inversion Problem}{Ioannis Kordonis, Petros Maragos}
+
+\arxiv{2612.40718v1}{The Blanc-Furter topological obstruction for the groups of birational transformations of ruled varieties}{Pascal Fong, Christian Urech}
+
+\arxiv{2612.40717v1}{Crepant resolutions of cyclic quotient fourfolds}{Dominik Burek}
+
+\arxiv{2612.40710v1}{Very free curves on smooth open varieties}{Jie Xu, Zheng Xu}
+
+\arxiv{2612.40692v1}{Semistable models of $X_0(p^r)$ over number fields}{Debargha Banerjee, Chitrabhanu Chaudhuri, Dhrubajyoti Das}
+
+\arxiv{2612.40668v1}{On effective integral points in abelian varieties minus several ample divisors}{Jorge Mello}
+
+\arxiv{2612.40665v1}{Geometric Separation of Variables for Hodge Moduli}{Daebeom Choi, Shengjing Xu}
+
+\arxiv{2612.40500v1}{Categorical enumerative invariants and semisimple cohomological field theories}{Yunfan He, Zhuoke Yang}
+
+\arxiv{2612.40499v1}{Higher-degree uniform denominators for a toric extension of Pólya's Positivstellensatz}{Colin Tan, Wing-Keung To}
+
+\arxiv{2612.40463v1}{Stability of syzygy bundles of Gieseker stable sheaves on surfaces}{Soham Mondal}
+
+\arxiv{2612.40249v1}{The Bruhat-Tits stratification and the $\mathbb{J}$-stratifications of affine Deligne-Lusztig varieties}{Ryosuke Shimada}
+
+\arxiv{2612.40229v1}{Separating Galois orbits of dessins d'enfants}{Vijaykumar Singh}
+
+\arxiv{2612.40220v1}{Stability of the normal bundle of a general canonical curve}{Izzet Coskun, Rong Du}
+
+\arxiv{2612.40060v1}{Higher rank triangle parts in bow varieties}{Hiraku Nakajima}
+
+\arxiv{2612.40016v1}{A Dichotomy Theorem for CSP-Based Ideal Membership}{Akbar Rafiey, Ashkan Soleymani, Patrick Jaillet}
+
+\arxiv{2612.39983v1}{A First Fundamental Theorem for Special Orthogonal Arcs}{Nathan Myles Nichols}
+
+\arxiv{2612.39964v1}{A Fourier-Mukai kernel for Kemboi-Segal}{Ashesh Bati, Patrick Luo, Richard P. Thomas}
+
+\arxiv{2612.39903v1}{Heights and energies of nef line bundles. I. Arithmetic measures and Monge-Ampère equations}{Shou-Wu Zhang}
+
+\arxiv{2612.39869v1}{Counterexamples to Mukai's conjecture on syzygies of algebraic varieties}{Federico Caucci, Jinhyung Park}
+
+\arxiv{2612.39852v1}{Positive polynomials on the sphere: average-case degree bounds for sum-of-squares representations}{Lorenzo Baldi, Khazhgali Kozhasov, Lucas Slot}
+
+\arxiv{2612.39791v1}{The Poincaré-Hopf theorem implies the dilaton theorem}{Atakan Hilmi Fırat}
+
+\arxiv{2612.39762v1}{The order of the top Hodge class on $\mathscr A_g$ and $\mathscr M_g$}{Emma Bishop, Michael Ruofan Zeng}
+
+\arxiv{2612.39721v1}{Smooth Approximation of \(ω\)-Plurisubharmonic Functions and the Polar Locus of a Big Class}{Xiangsen Qin}
+
+\arxiv{2612.39657v1}{Gauss-Manin connection and higher local fields}{Sergey Gorchinskiy, Victor Przyjalkowski}
+
+\arxiv{2612.39645v1}{The classification of Enriques manifolds of $\mathrm{K3}^{[n]}$-type}{Emanuele Macrì, Giovanni Mongardi}
+
+\arxiv{2612.39573v1}{Bouchard--Eynard topological recursion: x-y duality and integrability}{N. K. Chidambaram, A. Hock}
+
+\arxiv{2612.39564v1}{A Donaldson--Uhlenbeck--Yau correspondence for objects of the derived category}{Jacob Kryczka, Artan Sheshmani, Shing-Tung Yau}
+
+\arxiv{2612.39525v1}{Del Pezzo surfaces of degree 1 over finite fields}{Luke Karras}
+
+\arxiv{2612.39521v1}{Three minimal surfaces with $p_g=0$ and $(K^2,|π_1|)=(8,875),(6,1),(5,1)$}{Zoltán Szabó}
+
+\arxiv{2612.39502v1}{Orders of polynomial automorphisms with constant Jacobian matrix in dimension three}{Elżbieta Adamus, Zbigniew Hajto, Qiyue Tang}
+
+\arxiv{2612.39498v1}{A two-parameter family of genus three curves with generic Hodge group and torsion Ceresa normal function}{Haohua Deng}
+
+\arxiv{2612.39473v1}{On intersections of orbits of rational functions}{Fedor Pakovich}
+
+\arxiv{2612.39467v1}{The Lorentzian Hodge Conjecture}{Farhad Babaee}
+
+\arxiv{2612.39374v1}{An injectivity theorem for log canonical pairs}{Chenghao Qing, Hongzhao Sun, Xiangyu Zhou}
+
+\arxiv{2612.39199v1}{K3 Surfaces from Tetrahedral Volume}{Santanu Antu, Charles F. Doran, Hal M. Haggard 等}
+
+\arxiv{2612.39149v1}{The Baum-Bott rationality conjecture in codimension one}{Maurício Corrêa, José Seade}
+
+\arxiv{2612.39125v1}{Potential Hilbert property for generalized Kummer varieties}{Ze Xu}
+
+\arxiv{2612.39030v1}{Effective non-vanishing for quasi-smooth weighted complete intersections}{Puyang Yu}
+
+\arxiv{2612.39000v1}{$2$-rich Points for Lines on Cubic Threefold}{Changxing Miao, Rui Xie}
+
+\arxiv{2612.38989v1}{Optimal ramification bounds for lifting points on general linear and Siegel parahoric local models}{Qihang Li}
+
+\arxiv{2612.38950v1}{A proof of Nekrasov's magnificent four conjecture via the degeneration formula}{Xiaolong Liu}
+
+\arxiv{2612.38870v1}{Geometric Properties and Deformations of $p$-Cyclically Hyperbolic Compact Complex Manifolds}{Abdelouahab Khelifati}
+
+\arxiv{2612.38867v1}{The classical Nash problem implies the embedded Nash problem}{Javier de la Bodega}
+
+\arxiv{2612.38841v1}{On flatness of conic fibrations over singular bases}{Eleonora A. Romano}
+
+\arxiv{2612.38831v1}{Stratification of $μ$-constant plane branch families by poles of the complex zeta function}{Guillem Blanco, Roger Gómez-López}
+
+\arxiv{2612.38752v1}{The motivic Thom--Sebastiani theorem}{Pierre Descombes, Jakob Scholbach}
+
+\arxiv{2612.38742v1}{Symplectic reduction and antisymplectic involution}{Nikolay A. Tyurin}
+
+\arxiv{2612.38730v1}{Two conjectures on Lorentzian polynomial and balancing inequality for Witten r-spin numbers}{Kefeng Liu, Kaige Wei, Hao Xu}
+
+\arxiv{2612.38690v1}{All Genus Landau-Ginzburg/Calabi-Yau Correspondence for Quintic 3-Folds}{Shuai Guo, Felix Janda, Yongbin Ruan}
+
+\arxiv{2612.38639v1}{The MMP singularities of GIT versus Baily-Borel compactifications, II: locally symmetric varieties of type IV}{Dali Shen}
+
+\arxiv{2612.38636v1}{Categorical motivic spectra and categorical motives}{Bo Zhang}
+
+\arxiv{2612.38582v1}{Witt Cohen-Macaulayness of log canonical threefolds}{Jefferson Baudin, Fabio Bernasconi, Quentin Posva}
+
+\arxiv{2612.38331v1}{A Threefold in Fujiki class $\mathcal C$ That Admits no Algebraic Approximation}{Zhiyuan Jiang}
+
+\arxiv{2612.38280v1}{Multiple intersection multiplicities over regular local rings}{N. Caro-Tuesta}
+
+\arxiv{2612.38194v1}{Sharp optimal bounding constants of bounded ratios for Lorentzian matrices}{Hao Tang, Larry X. W. Wang}
+
+\arxiv{2612.38119v1}{Graded Quantum Cohomology and Lagrangian Branes}{Andrea Piccirilli}
+
+\arxiv{2612.38081v1}{Classification of projecting tops with applications for G2 manifolds}{Andreas Braun, Elli Heyes, Magdalena Larfors}
+
+\arxiv{2612.38038v1}{The structure of flat cohomology}{Danny Bragg, Martin Olsson}
+
+\arxiv{2612.38029v1}{Grothendieck's six-functor formalism for non-$\mathbb A^1$-invariant motivic theory}{Ruichuan Zhang}
+
+\arxiv{2612.37950v1}{Introduction to Differential Geometry of Spherical Coamoebas}{Velichka Milousheva, Mikhail Shkolnikov}
+
+\arxiv{2612.37894v1}{Smooth 3-polytopes}{Christian Haase, Kyle Huang}
+
+\arxiv{2612.37867v1}{On a question of Bhatt}{Zhouhang Mao, Shubhodip Mondal}
+
+\arxiv{2612.37749v1}{Manin's conjecture for equivariant compactifications of algebraic groups and homogeneous spaces}{Ramin Takloo-Bighash, Sho Tanimoto, Yuri Tschinkel}
+
+\arxiv{2612.37725v1}{Bondal--Orlov localization for klt type singularities}{Pat Lank}
+
+\arxiv{2612.37680v2}{Frame dependence of $\mathrm{Z}_{\mathrm{top}}$: the perturbative and the non-perturbative story}{Simon Douaud, Amir-Kian Kashani-Poor}
+
+\arxiv{2612.37629v1}{The dimensions behind a rosette: Planar cell rearrangements from metric graphs}{Türkü Özlüm Çelik}
+
+\arxiv{2612.37599v1}{Termination and finiteness of log canonical MMPs with an ample divisor in the boundary}{Zhengyu Hu, Zihao Huang}
+
+\arxiv{2612.37591v1}{Unramified Differential Forms and the Noether Problem in Positive Characteristic}{Boran Erol, Domenico Valloni}
+
+\arxiv{2612.37568v1}{Level sets and zeroes of a cubic and a quadratic form}{Nuno Arala, Christian Bernert, Jakob Glas}
+
+\arxiv{2612.37556v1}{A Note on CscK Metrics from Uniform K-Stability}{Shaosai Huang}
+
+\arxiv{2612.37464v1}{Division algebras for quantized character varieties and higher-rank skein unicity on closed surfaces}{Jun Peng}
+
+\arxiv{2612.37456v1}{Caporaso-Harris Algorithm for Quadratically Enriched Plane Curve Counts}{Andrés Jaramillo Puentes, Hannah Markwig, Sabrina Pauli 等}
+
+\arxiv{2612.37453v1}{Positivity of the CM Line Bundle on Weighted K-Moduli Spaces}{Daniel Apsley}
+
+\arxiv{2612.37333v1}{Matsumura's extension problem for pluricanonical forms in Kähler families II: Fujiki one-parameter degeneration case}{Jian Chen, Sheng Rao, Kai Wang}
+
+\arxiv{2612.37293v1}{A Lefschetz fixed-point formula for moduli of isocrystals}{Tomoyuki Abe, Hongjie Yu}
+
+\arxiv{2612.37252v1}{On Córdova-Shao algebraicity conjecture for $m$-Kronecker quivers and coprime dimensions}{So Okada}
+
+\arxiv{2612.37202v1}{The double ramification hierarchy of the relative projective line and the 2D-Toda hierarchy}{Paolo Rossi}
+
+\arxiv{2612.37144v1}{The symmetric crosscap number of two series of groups}{Sebastián Reyes-Carocca, Agustín Suazo}
+
+\arxiv{2612.37136v1}{On the quadratic forms from $I^n$ and virtual Pfister neighbours, and their $J$-invariant}{Andrei Lavrenov, Pavel Sechin, Maksim Zhykhovich}
+
+\arxiv{2612.37112v1}{Hausdorff Chow groups, adequate equivalence, and Abel--Jacobi kernels}{Youming Chen, Wenchuan Hu}
+
+\arxiv{2612.37072v1}{Genus-3 curves with isotrivial Prym varieties}{Adrian Clingher, Adam Logan, Andreas Malmendier 等}
+
+\arxiv{2612.36951v1}{Dual defects of lattice configurations: non-splitting flags and optimal Cayley decompositions}{Fedor Selyanin}
+
+\arxiv{2612.36887v1}{Lorentzian polynomial for the BGW quadratic}{Xuanyu Huang, Kefeng Liu, Hao Xu 等}
+
+\arxiv{2612.36845v1}{On positivity of $ψ$-classes on spaces of stable maps}{Alessio Cela, Yi Qun Liu}
+
+%AG end
+
+\section{RT \& QA}
+%RT&QA begin
+\arxiv{2612.41424v1}{Finite groups as full automorphism groups of holomorphic vertex operator algebras}{Chongying Dong, Li Ren, Haowu Wang}
+
+\arxiv{2612.41402v1}{A Gaussian Hierarchy of Lie Bracket Fluctuations}{Gabriel Raposo}
+
+\arxiv{2612.41395v1}{Kleshchev--Martin conjecture for cyclotomic KLR algebras of affine type A}{Jonathan Brundan, Alistair Savage, Ben Webster}
+
+\arxiv{2612.41393v1}{Twisted endoscopy for triality and adjoint lifting from $\mathrm{GL}_3$}{Yugo Takanashi}
+
+\arxiv{2612.41383v1}{Twisted endoscopy and triality}{Wee Teck Gan, Sug Woo Shin, Yugo Takanashi}
+
+\arxiv{2612.41345v1}{Schur-Weyl duality for Brauer algebras of type $C$}{Sulakhana Chowdhury, Shripad M. Garge}
+
+\arxiv{2612.41218v1}{The based rings of affine Weyl groups}{Xun Xie}
+
+\arxiv{2612.41182v1}{B-twisted boundary VOAs for 3d $\mathcal{N}=4$ non-abelian gauge theories: foundations}{Yutaka Yoshida}
+
+\arxiv{2612.41095v1}{A strong Poisson Dixmier--Moeglin equivalence for Jacobian Poisson structures}{Nirina Albert Razafimandimby}
+
+\arxiv{2612.41071v1}{Natural Jantzen-type filtrations and radical series of tilting modules for gl(m|n)}{Haibo Chen, Yang Chen, Yucai Su 等}
+
+\arxiv{2612.41041v1}{Finite character and dimension formulas for the periplectic Lie superalgebra}{Haibo Chen, Yang Chen, Yucai Su 等}
+
+\arxiv{2612.41033v1}{Derived and truncated Hecke categories of Langlands dual groups}{Naoki Imai}
+
+\arxiv{2612.41021v1}{Negut's composition-series and purity conjectures for quantum loop algebras}{Haibo Chen, Yucai Su, Ying Xu}
+
+\arxiv{2612.40888v1}{The Ziegler spectrum of a discrete valuation ring}{Pablo S. Ocal}
+
+\arxiv{2612.40872v1}{On geometric realization of Lusztig's symmetries}{Yixin Lan}
+
+\arxiv{2612.40695v1}{Extensions of irreducible modules over quantum affine sl2}{Jonas Nehme}
+
+\arxiv{2612.40626v1}{Smooth modules for affine Lie superalgebras II}{Lingen Ding, Xiangqian Guo, Yan Wang 等}
+
+\arxiv{2612.40494v1}{Tempered induced representations}{Siwei Liang}
+
+\arxiv{2612.40444v1}{Tensor Product Multiplicity for Affine Lie Algebras via Laurent Phenomenon Algebras}{Jiarui Fei}
+
+\arxiv{2612.40405v1}{Graded dimensions of Specht modules: formulas and coefficient properties}{Byung-Hak Hwang, Jihyeug Jang, Jaeseong Oh 等}
+
+\arxiv{2612.40322v1}{Berele-RS Correspondence and a Generalization of Dual Graded Graphs}{Masato Kobayashi, Tomoo Matsumura, Yasuhide Numata 等}
+
+\arxiv{2612.40191v1}{Character Ranks and Degree Bounds for Finite Symplectic Groups and Orthogonal Groups}{Shu-Yen Pan}
+
+\arxiv{2612.40060v1}{Higher rank triangle parts in bow varieties}{Hiraku Nakajima}
+
+\arxiv{2612.40055v1}{The description of the invariants of skew-symmetric arbitrary size matrix under cluster mutations}{G. Chelnokov}
+
+\arxiv{2612.39985v1}{Chiral differential operators and global vertex algebras on acyclic cluster varieties}{Xiaomin Tang, Yu Zhang}
+
+\arxiv{2612.39944v1}{Universal $K$-matrices for twisted Yangians}{Vidas Regelskis}
+
+\arxiv{2612.39934v1}{Automorphic Sup Norms and Rigidity}{Bernhard Krötz, Eitan Sayag}
+
+\arxiv{2612.39921v1}{Higher tropical friezes}{Thorsten Holm, Peter Jorgensen}
+
+\arxiv{2612.39878v1}{Atiyah-Bott localization in oriented cohomology theories and an application in representation theory}{Yaping Yang, Gufang Zhao}
+
+\arxiv{2612.39568v1}{On the first eigenvalue of a sphere invariant under a compact or symmetric group}{Ricardo A. E. Mendes, Bach Tran}
+
+\arxiv{2612.38989v1}{Optimal ramification bounds for lifting points on general linear and Siegel parahoric local models}{Qihang Li}
+
+\arxiv{2612.38787v1}{Marked combinatorial maps and locally gentle algebras}{Haigang Hu, Xiao-Chuang Wang, Yu Ye}
+
+\arxiv{2612.38736v1}{Quantum cluster algebras via Hall algebras associated to weighted projective lines}{Changjian Fu, Haicheng Zhang}
+
+\arxiv{2612.38670v1}{Rank growth in differential posets}{Shaheen Nazir, Syed Waqar Ali Shah}
+
+\arxiv{2612.38587v1}{Reducibility of parabolic Verma modules for basic classical Lie superalgebras}{Jing Jiang}
+
+\arxiv{2612.38558v1}{Vogan's conjecture on the heights of K-types of principal series}{Xuanchen Zhao}
+
+\arxiv{2612.38440v1}{Smooth $L^p$-factorization does not imply ordinary $L^p$-factorization for unitary representations}{Xingya Fan}
+
+\arxiv{2612.38395v1}{Derived equivalence via tilting and local realization for proper abelian subcategories}{Wei Hu, Junpeng Ren, Zheng-Gang Wu}
+
+\arxiv{2612.40246v1}{Central extensions and positive-energy representations of the Lie algebra of generalized Jacobi matrices}{Haibo Chen, Yang Chen, Xiaoling Liao 等}
+
+\arxiv{2612.37901v1}{On the Homology of 2-Step Nilpotent Lie Algebras Indexed by Trees}{Philip Hanlon, Alex Moon, GaYee Park}
+
+\arxiv{2612.37889v1}{A generalisation of the strong no loop theorem}{Rene Marczinzik}
+
+\arxiv{2612.37821v1}{A skew-symmetrizable extension of the theory of cyclically ordered quivers}{Scott Neville, Hugh Thomas}
+
+\arxiv{2612.37571v1}{Arrow groupoid-graded Hopf algebras and the hidden symmetries of quiver gauge theories}{Raschid Abedin, Elli Pomoni, Ana L. Retore 等}
+
+\arxiv{2612.37434v1}{The harmonic representation of $SU(p,q)$ as a restriction of the metaplectic representation: Complex Weyl symbols of representation operators}{Benjamin Cahen}
+
+\arxiv{2612.37252v1}{On Córdova-Shao algebraicity conjecture for $m$-Kronecker quivers and coprime dimensions}{So Okada}
+
+\arxiv{2612.37248v1}{Affine standard Lyndon words: classical types}{Corbet Elkins, Alexander Tsymbaliuk}
+
+\arxiv{2612.37171v1}{Exchange polytopes of rank three Laurent phenomenon algebras}{Oliver Daisey}
+
+\arxiv{2612.37094v1}{The dual fusion algebra: Algebraic properties and Schur positivity}{Ghislain Fourier}
+
+\arxiv{2612.37036v1}{Braiding universality in the Haagerup center}{Ulrich Thiel}
+
+\arxiv{2612.36979v1}{Pairs of linear relations: exact structure, indecomposables and Auslander-Reiten theory}{Santiago Gallego Hurtado, Gonzalo Medina}
+
+\arxiv{2612.36774v1}{An Introduction to Projective Representations of Groups}{Sumana Hatui, Pooja Singla}
+
+\arxiv{2612.36687v1}{Polynomial models for complex reflection groups}{Shripad M. Garge, Ashish Mishra}
+
+\arxiv{2612.36550v1}{Lifting stable equivalences of Morita type via central $p$-extensions}{Yu Kuzuhara}
+
+\arxiv{2612.36495v1}{Localization and Finite-Length Modules for the Takiff algebra sl(2)}{Andrei Babichenko}
+
+\arxiv{2612.36476v1}{Uniform Lifting of Points on Local Models with Prescribed Residue Fields}{Qihang Li}
+
+\arxiv{2612.36308v1}{Frobenii on shuffle algebras in positive characteristic}{Yaping Yang, Gufang Zhao}
+
+\arxiv{2612.36219v1}{The Hall--Littlewood lattice in the principal realization of $A_{n-1}^{(1)}$}{Huimin Gao, Naihuan Jing, Ning Liu}
+
+\arxiv{2612.36169v1}{Explicit bases for diagonal coinvariants in bounded degree}{Camilo González, Elizabeth Manosalva}
+
+\arxiv{2612.36117v1}{Tensor product embeddings and support containment in affine type}{Tom Goertzen, Sam Jeralds}
+
+\arxiv{2612.36116v1}{On reduced-word and full cluster deep loci: Equality criteria and strict inclusions}{Hanwen Quan}
+
+\arxiv{2612.36096v1}{Subregular tensor categories of type $G_2$}{Justin Greenough}
+
+\arxiv{2612.36069v1}{Cyclic Tensor Representations and Character-Twisted Frobenius--Schur indicators: Linear Algebra Models and Gelfand Pairs}{Hiroshi Mizukawa}
+
+\arxiv{2612.41433v1}{Volume conjecture for the Turaev-Viro invariants of certain nonorientable \(3\)-manifolds}{Qingtao Chen, Shengmao Zhu}
+
+\arxiv{2612.41424v1}{Finite groups as full automorphism groups of holomorphic vertex operator algebras}{Chongying Dong, Li Ren, Haowu Wang}
+
+\arxiv{2612.41355v1}{Orderability of skew braces}{Valeriy G. Bardakov, Mahender Singh}
+
+\arxiv{2612.41218v1}{The based rings of affine Weyl groups}{Xun Xie}
+
+\arxiv{2612.41182v1}{B-twisted boundary VOAs for 3d $\mathcal{N}=4$ non-abelian gauge theories: foundations}{Yutaka Yoshida}
+
+\arxiv{2612.41021v1}{Negut's composition-series and purity conjectures for quantum loop algebras}{Haibo Chen, Yucai Su, Ying Xu}
+
+\arxiv{2612.41011v1}{Strange identities for torus knots}{Diego Chicharro Gordo}
+
+\arxiv{2612.40939v1}{Gluing constructions of higher genus associators}{Benjamin Enriquez, Toyo Taniguchi}
+
+\arxiv{2612.40936v1}{Four-Dimensional $\mathcal{N}=2$ Gauge Theories and the Cotangent Yangian}{Masahito Yamazaki, Dongao Zhou}
+
+\arxiv{2612.40928v1}{Skein modules via perverse sheaves}{Sam Gunningham, Pavel Safronov}
+
+\arxiv{2612.40695v1}{Extensions of irreducible modules over quantum affine sl2}{Jonas Nehme}
+
+\arxiv{2612.40060v1}{Higher rank triangle parts in bow varieties}{Hiraku Nakajima}
+
+\arxiv{2612.39944v1}{Universal $K$-matrices for twisted Yangians}{Vidas Regelskis}
+
+\arxiv{2612.39878v1}{Atiyah-Bott localization in oriented cohomology theories and an application in representation theory}{Yaping Yang, Gufang Zhao}
+
+\arxiv{2612.39422v1}{Topological duality defect indices and modular units}{Kazunobu Maruyoshi}
+
+\arxiv{2612.38736v1}{Quantum cluster algebras via Hall algebras associated to weighted projective lines}{Changjian Fu, Haicheng Zhang}
+
+\arxiv{2612.38672v1}{$g$-Rationality, $g$-regularity and $C_2$-cofiniteness of unitary vertex operator algebras of CFT type}{Jiancai Sun, Ruochen Yang}
+
+\arxiv{2612.38418v1}{Twisted Regularity and Cofiniteness for Vertex Operator Algebras}{Jianzhi Han, Yang Shen}
+
+\arxiv{2612.38413v1}{Entropies and Noncommutative Poisson boundaries of discrete quantum groups}{Benjamin Anderson-Sackaney, Beomrae Jang}
+
+\arxiv{2612.40246v1}{Central extensions and positive-energy representations of the Lie algebra of generalized Jacobi matrices}{Haibo Chen, Yang Chen, Xiaoling Liao 等}
+
+\arxiv{2612.38207v1}{Quantum cluster realizations of $U_q(\mathfrak{sl}_N)$ with Belavin-Drinfeld twists}{Zixuan Wang, Yourong Zang}
+
+\arxiv{2612.37960v1}{Poisson structures on the centers of modular Yangians}{Bach Nguyen, Prasad Senesi}
+
+\arxiv{2612.37801v1}{Symmetry-protected multipartite entanglement detects SPTs}{Michele Del Zotto, Abhijit Gadde, Pavel Putrov 等}
+
+\arxiv{2612.37571v1}{Arrow groupoid-graded Hopf algebras and the hidden symmetries of quiver gauge theories}{Raschid Abedin, Elli Pomoni, Ana L. Retore 等}
+
+\arxiv{2612.37504v1}{A Higher Peripheral System for Welded Links}{George Altmann, Cristina Ana-Maria Anghel, João Faria Martins}
+
+\arxiv{2612.37464v1}{Division algebras for quantized character varieties and higher-rank skein unicity on closed surfaces}{Jun Peng}
+
+\arxiv{2612.37248v1}{Affine standard Lyndon words: classical types}{Corbet Elkins, Alexander Tsymbaliuk}
+
+\arxiv{2612.37036v1}{Braiding universality in the Haagerup center}{Ulrich Thiel}
+
+\arxiv{2612.37028v1}{Rack and Quandle Quantum Algebras: Associated Bialgebras and Current Algebras}{Anastasia Doikou}
+
+\arxiv{2612.36741v1}{Quantum BCOV Theory on Calabi--Yau Manifolds I : The Local Model}{Si Li, Minghao Wang}
+
+\arxiv{2612.36699v1}{Cocycle deformations of quantum principal bundles}{Jyotishman Bhowmick, Bappa Ghosh, Atibur Rahaman 等}
+
+\arxiv{2612.36669v1}{Proof of Thurston's positivity conjecture}{Semeon Arthamonov, Daniil Sarafannikov, Dmitry Solovyev}
+
+\arxiv{2612.36349v1}{Fusion Traces, Twisted Verlinde Formula and Holomorphic Extensions for Vertex Operator Algebras}{Yuhan Gu, Wenbin Jiang}
+
+\arxiv{2612.36308v1}{Frobenii on shuffle algebras in positive characteristic}{Yaping Yang, Gufang Zhao}
+
+\arxiv{2612.36115v1}{Failure of Chiral Formality}{Ahsan Z. Khan}
+
+\arxiv{2612.36096v1}{Subregular tensor categories of type $G_2$}{Justin Greenough}
+
+%RT&QA end
+
+
+\end{document}
